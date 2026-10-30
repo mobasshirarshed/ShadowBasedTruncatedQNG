@@ -1,0 +1,24 @@
+Run info
+
+Common
+- problem: 12-qubit, depth-6 1D Heisenberg chain
+- ansatz: chain entangler with Y/Z rotations
+- parameters: p = 144
+- steps: 150
+- seeds: 5, 7, 9, 11
+- energy shots: 1024
+- inactive SGD stepsize 0.015
+- base gradient/energy shots: 887,808 per iteration
+
+Weight-k ablation
+- Shadow-Hybrid k=2: stepsize 0.03, ridge lambda 0.1, shadow metric shots 60,000 per iteration
+- Shadow-Hybrid k=3: stepsize 0.025, ridge lambda 0.1, shadow metric shots 60,000 per iteration
+- Shadow-Hybrid k=4: stepsize 0.02 ridge lambda 0.1; shadow metric shots 60,000 per iteration
+
+Ridge-SGD ablation
+- Shadow-Hybrid: k=4, stepsize 0.02 ridge lambda 0.1; shadow metric shots 60,000 per iteration
+- Ridge-SGD: stepsize 0.02, ridge lambda 0.1
+
+Hybrid Ridge-SGD ablation
+- Shadow-Hybrid: k=4, stepsize 0.02  ridge lambda 0.1; shadow metric shots 60,000 per iteration
+- Hybrid Ridge-SGD: stepsize 0.02, ridge lambda 0.1

@@ -1,0 +1,36 @@
+Run info
+
+Common
+- problem: 12-qubit, depth-6 1D Ising chain
+- ansatz: chain entangler with Y/Z rotations
+- parameters: p = 144
+- steps: 150
+- seeds: 5, 7, 9, 11
+- energy shots: 1024
+- base gradient/energy shots: 591,872 per iteration
+
+Shadow-Hybrid
+- k: 4
+- stepsize: 0.02
+- ridge lambda: 0.1
+- PSD handling: local clipping
+- shadow metric shots: 60,000 per iteration
+
+BlockDiag-QNG
+- stepsize: 0.045
+- ridge lambda: 0.1
+- block count used for shot accounting: 12
+- metric shots: 2,048 per block
+
+SGD
+- stepsize: 0.03
+
+Adam
+- stepsize: 0.01
+
+RNG
+- stepsize: 0.018
+- ridge lambda: 0.1
+- measurement basis: random
+- basis layers: 2
+- metric shots: 2,048

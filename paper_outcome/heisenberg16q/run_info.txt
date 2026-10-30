@@ -1,0 +1,36 @@
+Run info
+
+Common
+- problem: 16-qubit, depth-8 1D Heisenberg chain
+- ansatz: chain entangler with Y/Z rotations
+- parameters: p = 256
+- steps: 200
+- seeds: 5, 9, 11
+- energy shots: 1024
+- base gradient/energy shots: 1,575,936 per iteration
+
+Shadow-Hybrid
+- k: 4
+- stepsize: 0.02
+- ridge lambda: 0.1
+- PSD handling: local clipping
+- shadow metric shots: 100,000 per iteration
+
+BlockDiag-QNG
+- stepsize: 0.04
+- ridge lambda: 0.1
+- block count used for shot accounting: 16
+- metric shots: 2,048 per block
+
+SGD
+- stepsize: 0.025
+
+Adam
+- stepsize: 0.01
+
+RNG
+- stepsize: 0.02
+- ridge lambda: 0.2
+- measurement basis: random
+- basis layers: 2
+- metric shots: 2048
